@@ -3,7 +3,7 @@
 
 **Software Developer | Full-Stack Engineering | Ideation**
 
-📍 Calgary, Canada · [LinkedIn](YOUR_LINKEDIN_URL)
+📍 Calgary, Canada · [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/kupranav/))
 
 ## About Me
 
