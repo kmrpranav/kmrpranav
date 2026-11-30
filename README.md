@@ -1,97 +1,117 @@
-<h1 align="center">Hey, I'm Pranav Kumar 👋</h1>
 
-<p align="center">
-  <b>Computer Science @ University of Calgary</b><br/>
-  Building software, exploring AI, and turning ideas into usable projects.
-</p>
+# Hey, I'm Pranav Kumar 👋
 
-<p align="center">
-  <a href="https://github.com/kmrpranav"></a>
-  <a href="https://www.linkedin.com/in/kupranav/">
-    <img src="https://img.shields.io/badge/LinkedIn-Pranav%20Kumar-blue?logo=linkedin" />
-  </a>
-</p>
+**Software Developer | Full-Stack Engineering | Ideation**
 
----
+📍 Calgary, Canada · [LinkedIn](YOUR_LINKEDIN_URL)
 
-### 🧑‍💻 About Me
+## About Me
 
-```bash
-> whoami
-Pranav Kumar — Bachelors of Computer Science at Uofc 
+I'm a Computer Science graduate from the University of Calgary who enjoys turning seemingly impossible ideas into working solutions.
 
-> location
-Calgary, Alberta 🇨🇦
+I thrive on challenges that push me beyond what I already know. Whether it's developing full-stack applications, experimenting with hardware, or exploring emerging technologies, I'm driven by curiosity and the desire to understand how things work.
 
-> interests
-full-stack development • AI tools • productivity apps • games • clean APIs
+I believe great engineering is a balance between being innovative and being dependable — creating things that are not only exciting but also work when they matter.
 
-> currently_building
-projects that are practical, polished, and fun to use
+## Professional Experience
 
-> mindset
-learn fast, build faster, improve constantly
-```
+<table>
+  <tr>
+    <td width="85" align="center">
+      <img src="./assets/humanae.png" width="65" alt="Humanae"/>
+    </td>
+    <td>
+      <b>Full-Stack Developer Intern</b><br/>
+      Humanae<br/><br/>
+      Developing and maintaining production SaaS applications using React, Next.js, TypeScript, Redis, and backend APIs. Worked on improving OAuth workflows, reducing response times by 85%, and enhancing event management functionality.
+    </td>
+  </tr>
+  <tr>
+    <td width="85" align="center">
+      <img src="./assets/star-accounting.png" width="65" alt="Star Accounting"/>
+    </td>
+    <td>
+      <b>IT Support Intern</b><br/>
+      Star Accounting<br/><br/>
+      Gained practical experience in IT support and troubleshooting technology-related issues within a professional business environment.
+    </td>
+  </tr>
+  <tr>
+    <td width="85" align="center">
+      <img src="./assets/uofc.png" width="65" alt="University of Calgary"/>
+    </td>
+    <td>
+      <b>Teaching Assistant</b><br/>
+      University of Calgary<br/><br/>
+      Helped students develop their understanding of C programming and Assembly, explained complex programming concepts, and evaluated assignments for over 25 students.
+    </td>
+  </tr>
+</table>
 
----
+## Volunteer Experience & Achievements
 
-### 🛠 Tech Stack
+### 🥇 Hack the Change — 1st Place
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,js,ts,html,css,react,nodejs,git,github,vscode" />
-</p>
+**HeadsUp — Hands-Free Computing**
 
----
+An accessibility-focused solution that transforms AirPods into a hands-free computer controller. Using head movements, users can navigate and interact with their computers without relying on a traditional mouse or camera, creating a more accessible and privacy-conscious computing experience.
 
-### 🚀 Featured Work
+`Swift` `TypeScript` `Motion Sensors` `Accessibility`
 
-| Project | What it shows |
-|---|---|
-| **SnakeGame** | C programming, game logic, fundamentals |
-| **CalgaryHacks25** | JavaScript, hackathon-style teamwork, fast prototyping |
-| **Footnotes** | Python, API bridge work, backend thinking |
-| **clarity-browser** | TypeScript, productivity software, AI integration |
-| **481fittracker** | JavaScript, app development, user-focused features |
+<img src="./assets/headsup.png" width="650" alt="HeadsUp"/>
 
----
+### 🥉 Cursor Hackathon — 3rd Place
 
-### 📊 GitHub Snapshot
+**Clarity Browser**
 
-<p align="center">
-  <img src="./Clarity.png" alt="Clarity Browser screenshot" />
-</p>
+<!-- Add a short explanation of the problem Clarity Browser
+solves, its core functionality, and what makes it different. -->
 
+<img src="./assets/clarity-browser.png" width="650" alt="Clarity Browser"/>
 
-<p align="center">
-  <img src="./Snake.png" alt="SnakeGame screenshot" />
-</p>
+### 🎓 Science Mentorship Program
 
----
+**Student Mentor | University of Calgary**
 
-### 🧩 What I Like Building
+Supporting students as they navigate university life, academic challenges, and personal development. Sharing insights from my own university experience while helping others build confidence and find direction.
 
-- useful web apps with clean interfaces  
-- tools that make people more productive  
-- AI-powered features that feel practical, not gimmicky  
-- small games and experiments that sharpen fundamentals  
+### 🌱 Software Developer @ EnTech
 
----
+**Calgary Air Quality Map — Ongoing**
 
-<p align="center">
-  <i>"Build things. Break things. Learn from both."</i>
-</p>
+Collaborating on an environmental technology initiative that combines real-time air quality sensor data, weather conditions, wildfire activity, traffic, and urban infrastructure to better understand Calgary's air quality.
 
-<!--
-**kmrpranav/kmrpranav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My current focus is on PurpleAir sensor data, including live data ingestion, historical data processing, data cleaning, and humidity correction. The project aims to incorporate machine learning and an interactive map to make neighbourhood-level air quality information more accessible.
 
-Here are some ideas to get you started:
+`Python` `AWS` `Data Engineering` `IoT` `Machine Learning`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Other Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FootNotes</h3>
+      <p>
+        An experimental hands-free music controller that uses foot pressure at different angles to navigate between songs. Built to explore sensor-based interactions and Bluetooth communication between hardware and software.
+      </p>
+      <code>ESP32</code>
+      <code>BLE</code>
+      <code>IoT</code>
+      <code>Pressure Sensors</code>
+      <br/><br/>
+      <img src="./assets/footnotes.png" width="100%" alt="FootNotes"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ComposureIQ — Top 4 Finalist</h3>
+      <p>
+        A wearable-powered interview preparation assistant that uses physiological signals to help users understand their composure during interviews, without interrupting their responses.
+      </p>
+      <code>Garmin</code>
+      <code>Monkey C</code>
+      <code>FastAPI</code>
+      <code>React</code>
+      <br/><br/>
+      <img src="./assets/composureiq.png" width="100%" alt="ComposureIQ"/>
+    </td>
+  </tr>
+</table>
