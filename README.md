@@ -64,8 +64,9 @@ An accessibility-focused solution that transforms AirPods into a hands-free comp
 
 **Clarity Browser**
 
-<!-- Add a short explanation of the problem Clarity Browser
-solves, its core functionality, and what makes it different. -->
+An AI-powered browser designed to help professionals manage workplace stress and meeting-related anxiety. By integrating personal and work calendars, Clarity proactively identifies upcoming meetings, helps users draft messages to request support or reschedule commitments, and provides an AI wellness coach with guided breathing exercises, creating a more mindful and supportive work experience.
+
+`Electron` `TypeScript` `Google Calendar API` `Jira API` `OpenAI API`
 
 <img src="./assets/clarity-browser.png" width="650" alt="Clarity Browser"/>
 
