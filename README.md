@@ -50,7 +50,7 @@ I believe great engineering is a balance between being innovative and being depe
 
 ## Volunteer Experience & Achievements
 
-### 🥇 Hack the Change — 1st Place
+### 🥇 1st @ Hack the Change [DevPost](https://devpost.com/software/akdq46-dynamo-headsup)
 
 **HeadsUp — Hands-Free Computing**
 
@@ -60,7 +60,7 @@ An accessibility-focused solution that transforms AirPods into a hands-free comp
 
 <img src="./assets/headsup.png" width="650" alt="HeadsUp"/>
 
-### 🥉 Cursor Hackathon — 3rd Place
+### 🥉 3rd @ Cursor Hackathon [DevPost](https://devpost.com/software/clarity-browser)
 
 **Clarity Browser**
 
@@ -69,12 +69,6 @@ An AI-powered browser designed to help professionals manage workplace stress and
 `Electron` `TypeScript` `Google Calendar API` `Jira API` `OpenAI API`
 
 <img src="./assets/clarity-browser.png" width="650" alt="Clarity Browser"/>
-
-### 🎓 Science Mentorship Program
-
-**Student Mentor | University of Calgary**
-
-Supporting students as they navigate university life, academic challenges, and personal development. Sharing insights from my own university experience while helping others build confidence and find direction.
 
 ### 🌱 Software Developer @ EnTech
 
@@ -87,6 +81,12 @@ My current focus is on PurpleAir sensor data, including live data ingestion, his
 <img src="./assets/entech.png" width="650" alt="EnTech"/>
 
 `Python` `AWS` `Data Engineering` `IoT` `Machine Learning`
+
+### 🎓 Science Mentorship Program
+
+**Student Mentor | University of Calgary**
+
+Supporting students as they navigate university life, academic challenges, and personal development. Sharing insights from my own university experience while helping others build confidence and find direction.
 
 ## Other Projects
 
