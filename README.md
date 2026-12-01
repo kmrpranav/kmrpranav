@@ -1,7 +1,7 @@
 
 # Hey, I'm Pranav Kumar 👋
 
-**Software Developer | Full-Stack Engineering | Ideator**
+**Software Developer | Full-Stack Engineering | Builder**
 
 📍 Calgary, Canada · [LinkedIn](https://www.linkedin.com/in/kupranav/)
 
