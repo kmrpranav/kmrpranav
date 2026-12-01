@@ -52,7 +52,7 @@ I believe great engineering is a balance between being innovative and being depe
 
 ### 🥇 1st @ Hack the Change [DevPost](https://devpost.com/software/akdq46-dynamo-headsup)
 
-**HeadsUp — Hands-Free Computing**
+**HeadsUp**
 
 An accessibility-focused solution that transforms AirPods into a hands-free computer controller. Using head movements, users can navigate and interact with their computers without relying on a traditional mouse or camera, creating a more accessible and privacy-conscious computing experience.
 
