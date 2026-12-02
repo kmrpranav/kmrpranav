@@ -102,7 +102,7 @@ Supporting students as they navigate university life, academic challenges, and p
       <code>IoT</code>
       <code>Pressure Sensors</code>
       <br/><br/>
-      <img src="./assets/footnotes.png" width="100%" alt="FootNotes"/>
+      <img src="./assets/footnotes.png" width="325" height="200" alt="FootNotes"/>
     </td>
     <td width="50%" valign="top">
       <h3>ComposureIQ — Top 4 Finalist</h3>
@@ -114,7 +114,7 @@ Supporting students as they navigate university life, academic challenges, and p
       <code>FastAPI</code>
       <code>React</code>
       <br/><br/>
-      <img src="./assets/composureiq.png" width="100%" alt="ComposureIQ"/>
+      <img src="./assets/composureiq.png" width="325" height="200" alt="ComposureIQ"/>
     </td>
   </tr>
 </table>
