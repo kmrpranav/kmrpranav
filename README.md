@@ -7,11 +7,11 @@
 
 ## About Me
 
-I'm a Computer Science graduate from the University of Calgary who enjoys turning seemingly impossible ideas into working solutions.
+I'm a Computer Science graduate from the University of Calgary who enjoys turning unconventional ideas into working products.
 
-I thrive on challenges that push me beyond what I already know. Whether it's developing full-stack applications, experimenting with hardware, or exploring emerging technologies, I'm driven by curiosity and the desire to understand how things work.
+From transforming AirPods into computer controllers to optimizing production authentication systems, I enjoy exploring unfamiliar technologies and solving problems that challenge what I already know.
 
-I believe great engineering is a balance between being innovative and being dependable, creating things that are not only exciting but also work when they matter.
+I aim to be innovative in what I build and dependable in how I build it.
 
 ## Professional Experience
 
