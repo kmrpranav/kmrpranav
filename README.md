@@ -78,9 +78,9 @@ Collaborating on an environmental technology initiative that combines real-time 
 
 My current focus is on PurpleAir sensor data, including live data ingestion, historical data processing, data cleaning, and humidity correction. The project aims to incorporate machine learning and an interactive map to make neighbourhood-level air quality information more accessible.
 
-<img src="./assets/entech.png" width="650" height="366" alt="EnTech"/>
-
 `Python` `AWS` `Data Engineering` `IoT` `Machine Learning`
+
+<img src="./assets/entech.png" width="650" height="366" alt="EnTech"/>
 
 ### 🎓 Science Mentorship Program
 
