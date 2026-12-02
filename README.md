@@ -58,7 +58,7 @@ An accessibility-focused solution that transforms AirPods into a hands-free comp
 
 `Swift` `TypeScript` `Motion Sensors` `Accessibility`
 
-<img src="./assets/headsup.png" width="650" height="366" alt="HeadsUp"/>
+<img src="./assets/headsup.png" width="650"  alt="HeadsUp"/>
 
 ### 🥉 3rd @ Cursor Hackathon [DevPost](https://devpost.com/software/clarity-browser)
 
@@ -68,7 +68,7 @@ An AI-powered browser designed to help professionals manage workplace stress and
 
 `Electron` `TypeScript` `Google Calendar API` `Jira API` `OpenAI API`
 
-<img src="./assets/clarity-browser.png" width="650" height="366" alt="Clarity Browser"/>
+<img src="./assets/clarity-browser.png" width="650" alt="Clarity Browser"/>
 
 ### 🌱 Software Developer @ EnTech
 
@@ -80,7 +80,7 @@ My current focus is on PurpleAir sensor data, including live data ingestion, his
 
 `Python` `AWS` `Data Engineering` `IoT` `Machine Learning`
 
-<img src="./assets/entech.png" width="650" height="366" alt="EnTech"/>
+<img src="./assets/entech.png" width="650" alt="EnTech"/>
 
 ### 🎓 Science Mentorship Program
 
